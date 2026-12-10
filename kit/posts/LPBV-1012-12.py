@@ -24,7 +24,7 @@ sl = [
     # 3 — pra durar mais
     s(3, N, "ia:ia-camiseta-mancha-01", "veil",
       '<div class="area" style="top:290px"><span class="eyebrow">Dica</span>'
-      '<h2 class="h md" style="margin-top:14px">Pra o uniforme <em>durar mais</em></h2>'
+      '<h2 class="h md" style="margin-top:14px">Pro uniforme <em>durar mais</em></h2>'
       '<div class="glass" style="margin-top:44px">'
       + ilist([("spark", "Mancha de graxa, comida ou caneta: <b>trate antes</b> de lavar"),
                ("fold", "Lave <b>do avesso</b> pra cor e o logo durarem"),
