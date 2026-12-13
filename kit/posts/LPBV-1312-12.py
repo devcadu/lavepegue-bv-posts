@@ -18,7 +18,7 @@ sl = [
       '<div class="area" style="bottom:150px">'
       + boxes(("cy", "Parece limpo"), ("pl big", "não quer dizer"), ("pl big", "que está limpo."))
       + '<div class="glass" style="margin-top:40px">'
-      + ilist([("spark", "Úmido e morno, o pano junta <b>micróbios</b> sem mudar de cara"),
+      + ilist([("spark", "Úmido e morno, o pano junta micróbios <b>sem mudar de cara</b>"),
                ("nose", "O <b>cheiro</b> só aparece depois"),
                ("clock", "Num estudo, <b>49 de 100</b> panos usados tinham muita bactéria")])
       + "</div>" + fonte("Catraca Livre") + "</div>", pos="center 45%"),
